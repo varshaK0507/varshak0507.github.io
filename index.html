@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Varsha Kotturri portfolio</title>
+<meta name="claude:search" content="Engineering portfolio website for Varsha Kotturri. The animated cover shows threads of light over a dusk landscape forming a robot arm, gears, a book, a satellite and a chip. Below it, project dropdowns open to show details and photos. It also has an experience page, a resume that opens as a PDF, and contact links. Also known as a personal site.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Engineering student at McMaster, working on everything from robot grippers to satellite software.">
+<meta property="og:type" content="website"><meta property="og:title" content="Varsha Kotturri"><meta property="og:description" content="Engineering student at McMaster, working on everything from robot grippers to satellite software."><meta property="og:url" content="https://varshak0507.github.io/"><meta property="og:image" content="https://varshak0507.github.io/cover.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2317143a'/%3E%3Cpath d='M8 8l8 16 8-16' fill='none' stroke='%23ffc0b8' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Jura:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#f4effb;--dim:#bdb3d2;--line:#383058;--hot:#ffc0b8}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:#0b0b20;color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+.hero{position:relative;height:100svh;min-height:640px;overflow:clip;background:linear-gradient(#070817,#17143a 45%,#3a2148 66%,#0d0d26 78%)}
+#sky{position:absolute;inset:0;width:100%;height:100%;display:block}
+nav{position:relative;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:26px max(4.6vw,18px)}
+nav b{font-weight:600;font-size:20px}nav a{text-decoration:none;margin-left:26px;padding:10px 0}nav a:hover{color:var(--hot)}
+.copy{position:absolute;z-index:2;left:max(4.6vw,18px);top:50%;translate:0 -54%;width:min(500px,40vw)}
+h1{font-weight:400;font-size:clamp(46px,5.6vw,88px);line-height:.98;letter-spacing:-.04em;margin:0 0 22px;text-wrap:balance}
+.copy::before{content:'';position:absolute;inset:-24% -34% -26% -40%;z-index:-1;background:radial-gradient(closest-side,#0c0b22f2,#0c0b22b8 48%,#0c0b2200)}
+.copy p{margin:0 0 32px;color:var(--dim);max-width:36ch;font-size:18px}
+.cta{display:inline-block;background:var(--ink);color:#17132f;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:4px}.cta:hover{background:var(--hot)}
+#pause{position:absolute;z-index:2;right:max(4.6vw,18px);bottom:20px;min-height:44px;padding:0 4px;background:none;border:0;color:var(--dim);font:inherit;font-size:15px;cursor:pointer}#pause:hover{color:var(--ink)}
+.work{position:relative;padding:clamp(56px,8vw,110px) max(4.6vw,18px);background:linear-gradient(#0b0b20,#141130)}
+h2{font-weight:400;font-size:clamp(32px,3.6vw,50px);letter-spacing:-.03em;line-height:1.05;margin:0 0 34px}
+.work article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:8px 40px;padding:26px 0;border-top:1px solid var(--line)}
+h3{font-weight:500;font-size:24px;margin:0;line-height:1.2}.work p{margin:0;max-width:62ch}.work small{display:block;font-size:15px;color:var(--dim);margin-top:8px}
+@media(max-width:800px){.copy::before{display:none}.copy{top:92px;translate:none;width:auto;right:18px}.copy p{margin-bottom:22px;font-size:17px}.work article{grid-template-columns:minmax(0,1fr)}nav a{margin-left:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+h1,h2,h3,nav b{font-family:Jura,Figtree,sans-serif}nav b{font-weight:500;font-size:23px}h1{font-size:clamp(40px,5.2vw,84px);line-height:1.06;letter-spacing:-.01em}h2{letter-spacing:-.01em}h3{font-weight:600}
+nav{flex-wrap:wrap;gap:4px 26px}nav div{display:flex;align-items:center;gap:26px}nav a{margin:0}nav b a{padding:10px 0}nav a[aria-current]{color:var(--hot)}
+nav .res{border:1px solid #f4effb8c;border-radius:4px;padding:8px 16px}nav .res:hover{border-color:var(--hot)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}.ghost{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px #f4effb8c}.ghost:hover{color:#17132f}
+[hidden]{display:none!important}
+body:not([data-view=home]) .hero{height:56svh;min-height:430px}body:not([data-view=home]) .copy{translate:0 -38%}body:not([data-view=home]) h1{font-size:clamp(42px,4.8vw,72px)}
+h1:focus{outline:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.work>*{max-width:1240px;margin-inline:auto}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 28px;gap:8px 40px;align-items:start;padding:28px 0;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary:hover h3{color:var(--hot)}
+summary i{position:relative;width:28px;height:28px}summary i::before,summary i::after{content:'';position:absolute;left:5px;right:5px;top:13px;height:2px;background:var(--hot);transition:rotate .25s}summary i::after{rotate:90deg}details[open] summary i::after{rotate:0deg}
+.more{padding:4px 0 44px}.more .txt{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 28px;gap:0 40px}.more .txt>div{grid-column:2}.more p{margin:0 0 14px;color:#ddd5ea}
+.pics{display:flex;gap:16px;margin:26px 0 0;align-items:flex-start}figure{margin:0;flex:var(--r) 1 0}figure img{display:block;width:100%;height:auto;border-radius:4px}figcaption{font-size:15px;color:var(--dim);margin-top:8px}
+.one{max-width:914px}
+.job{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:14px 40px;padding:40px 0;border-top:1px solid var(--line)}.job h2{margin:0 0 8px;font-size:clamp(28px,2.8vw,40px)}.job>div>p{color:var(--dim)}.job ul{margin:0;padding:0;list-style:none}.job li{padding:0 0 18px;max-width:60ch;font-size:19px}.job li:last-child{padding:0}.job small{display:block;font-size:15px;color:var(--dim);margin-top:20px}
+footer{background:#141130;padding:clamp(48px,7vw,90px) max(4.6vw,18px)}footer>*{max-width:1240px;margin-inline:auto}footer h2{margin-bottom:18px}footer div{display:flex;flex-wrap:wrap;gap:6px 30px}footer a{padding:10px 0;overflow-wrap:anywhere}footer a:hover{color:var(--hot)}
+@media(max-width:1000px){.copy p{max-width:27ch}}
+@media(max-width:800px){.copy p{max-width:36ch}.btns .cta{padding:13px 17px}nav{padding-top:18px}nav div{gap:18px}nav .res{padding:7px 12px}.hero .copy{top:128px}body:not([data-view=home]) .copy{translate:none;top:140px}body:not([data-view=home]) .hero{height:380px;min-height:0}
+summary{grid-template-columns:minmax(0,1fr) 28px}summary p{grid-column:1;grid-row:2}summary i{grid-column:2;grid-row:1}.more .txt,.job{grid-template-columns:minmax(0,1fr)}.more .txt>div{grid-column:1}.pics{flex-wrap:wrap}.pics figure{flex:1 1 40%}.pics .w{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){summary i::before,summary i::after{transition:none}}
+</style></head><body data-view="home">
+<section class="hero"><canvas id="sky" aria-hidden="true"></canvas>
+<nav><b><a href="#home">Varsha Kotturri</a></b><div><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a class="res" href="Varsha_Kotturri_Resume.pdf" target="_blank" rel="noopener">Resume<span class="sr"> (PDF, opens in a new tab)</span></a></div></nav>
+<div class="copy" data-for="home"><h1 tabindex="-1">I bring ideas to life.</h1><p>I'm an engineering student at McMaster, working on everything from robot grippers to satellite software.</p><div class="btns"><a class="cta" href="#projects">See the projects</a><a class="cta ghost" href="Varsha_Kotturri_Resume.pdf" target="_blank" rel="noopener">View my resume<span class="sr"> (PDF, opens in a new tab)</span></a></div></div>
+<div class="copy" data-for="experience" hidden><h1 tabindex="-1">Experience</h1><p>I've designed learning games, built an AI tool for a renovation company, and tutored math.</p></div>
+<button id="pause" type="button">Pause motion</button></section>
+<section class="work" id="projects" data-for="home"><h2>Projects</h2>
+<details><summary><h3>Assistive page turner</h3><p>A push-button device that turns book pages for a client with mobility impairments.<small>Arduino, C++, servo motors, CAD</small></p><i aria-hidden="true"></i></summary><div class="more"><div class="txt"><div><p>I managed the team, which meant delegating tasks and keeping everyone organized. I also programmed the servo motion, worked on the electronics, and contributed to the CAD and design iterations.</p><p>We went from sketches to an early prototype to the final version. In testing, the arm couldn't handle every type of paper, so its tip was redesigned with interchangeable grips.</p></div></div><div class="pics"><figure class="" style="--r:1.272"><img src="page-turner-sketch-1.png" width="295" height="232" loading="lazy" alt="Pencil sketch of an open book in a frame with an arm mounted at the top"><figcaption>First sketch</figcaption></figure><figure class="" style="--r:1.157"><img src="page-turner-sketch-2.png" width="265" height="229" loading="lazy" alt="Pencil sketch of a flat base with a jointed arm and a wheel"><figcaption>Second sketch</figcaption></figure><figure class="w" style="--r:1.272"><img src="page-turner-early-prototype.png" width="313" height="246" loading="lazy" alt="Open book on a board with an Arduino, loose wiring, one wheel and a servo arm"><figcaption>Early prototype</figcaption></figure><figure class="w" style="--r:1.789"><img src="page-turner-final.png" width="499" height="279" loading="lazy" alt="Open book on a wooden base with two yellow wheels, a servo arm and two push buttons"><figcaption>Final prototype</figcaption></figure></div></div></details>
+<details><summary><h3>Robotic gripper for warehouse picking</h3><p>A gripper that lets a Q-Arm robot pick up and place items in a simulated warehouse.<small>Q-Arm, CAD, prototype testing</small></p><i aria-hidden="true"></i></summary><div class="more"><div class="txt"><div><p>Our team's gripper uses a small gear motor to drive two geared fingers, for picking and placing items the way an order-fulfillment cell would.</p><p>I worked on the code that controls the arm's pick-up sequence, and contributed to the gripper's CAD and testing.</p></div></div><div class="pics one"><figure class="w" style="--r:1.665"><img src="gripper-exploded-view-no-title-block.png" width="914" height="549" loading="lazy" alt="Exploded CAD drawing of the gripper showing two geared fingers, a spur gear, a mounting plate and a motor, with a parts list"><figcaption>Exploded view of the gripper</figcaption></figure></div></div></details>
+<details><summary><h3>Email spam detector</h3><p>A web app that tells you whether an email looks like spam.<small>Python, pandas, scikit-learn, Streamlit</small></p><i aria-hidden="true"></i></summary><div class="more"><div class="txt"><div><p>I cleaned the dataset, turned the email text into word counts, and trained a Naive Bayes classifier on 80% of the emails. It reached about 95% accuracy on the 20% I held back for testing.</p><p>Then I built a Streamlit app around it, so you can paste in an email and get a result right away.</p></div></div></div></details>
+<details><summary><h3>12V-to-5V buck converter</h3><p>A power converter board I took from schematic to PCB layout.<small>KiCad</small></p><i aria-hidden="true"></i></summary><div class="more"><div class="txt"><div><p>I chose the filtering and regulation components, then placed the parts and routed the power connections in KiCad.</p></div></div></div></details>
+</section>
+<section class="work" data-for="experience" hidden>
+<div class="job"><div><h2>Game Design / UI/UX Intern</h2><p>English Islands<br>July to September 2026</p></div><div><ul><li>Designed interactive English-learning games for an educational platform used by students across Canada.</li><li>Turned language-learning objectives into game mechanics and interfaces.</li><li>Iterated on the designs to improve usability and student engagement.</li></ul><small>Figma, proprietary game development software</small></div></div>
+<div class="job"><div><h2>AI Solutions Consultant</h2><p>Roberto Renovations<br>February to April 2026</p></div><div><ul><li>Built an AI-powered lead-generation tool that identifies, organizes and qualifies potential customers.</li><li>Integrated AI tools and APIs to automate the workflow.</li><li>Wrote the implementation plan from business requirements, then tested and refined the tool based on stakeholder feedback.</li></ul><small>AI tools and APIs, workflow automation</small></div></div>
+<div class="job"><div><h2>Math Tutor</h2><p>Kumon<br>January 2023 to May 2026</p></div><div><ul><li>Tutored students from elementary through high school.</li><li>Found gaps in understanding and adapted explanations to each learner.</li></ul></div></div>
+</section>
+<footer id="contact"><h2>Have an internship, a project or a question? Send me a note.</h2><div><a href="mailto:vkotturri0507@gmail.com">vkotturri0507@gmail.com</a><a href="https://www.linkedin.com/in/varsha-kotturri-a8b694282">LinkedIn</a><a href="https://github.com/varshaK0507">GitHub</a></div></footer>
+<script>
+{// which page is showing: #experience is a page, #projects and #contact are places
+const $$=q=>[...document.querySelectorAll(q)],names={home:'Varsha Kotturri portfolio',experience:'Experience, Varsha Kotturri'};
+const show=first=>{const h=location.hash.slice(1),old=document.body.dataset.view,view=h=='experience'?h:h=='contact'?old:'home';
+document.body.dataset.view=view;document.title=names[view];$$('[data-for]').forEach(e=>e.hidden=e.dataset.for!=view);$$('nav a').forEach(a=>a.hash=='#'+view&&view!='home'?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+if(h=='projects'||h=='contact'){document.getElementById(h).scrollIntoView();return}
+if(!first){scrollTo({top:0,behavior:'instant'});if(old!=view)document.querySelector(`.copy[data-for=${view}] h1`).focus({preventScroll:true})}};
+addEventListener('hashchange',()=>show());show(true);
+}
+</script>
+<script src="three.min.js"></script>
+<script>
+if(window.THREE){
+const T=THREE,cv=document.getElementById('sky'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const r=new T.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-performance'});
+const S=new T.Scene,cam=new T.PerspectiveCamera(34,1.6,.1,120),U={t:{value:0},grow:{value:0},px:{value:1}};
+// ---- the landscape ----
+const height=(x,z)=>{const f=Math.min(1,Math.hypot(x,z*1.1)/9);return .95*Math.sin(x*.21+1.1)*Math.cos(z*.17+.4)*f+.42*Math.sin(x*.43-z*.31)*f+.5*Math.sin(z*.24+x*.08)*f-.2+Math.max(0,-z-9)*.055};
+const tint=`vec3 tint(float k){k=clamp(k,0.,1.);return mix(mix(vec3(.45,.60,1.),vec3(.76,.64,1.),smoothstep(0.,.5,k)),vec3(1.,.70,.68),smoothstep(.45,1.,k));}`;
+const skyFn=`vec3 sky(float y){vec3 c=mix(vec3(.205,.115,.225),vec3(.10,.07,.19),smoothstep(0.,.10,y));c=mix(c,vec3(.045,.042,.135),smoothstep(.08,.30,y));return mix(c,vec3(.02,.022,.07),smoothstep(.25,.62,y));}`;
+S.add(new T.Mesh(new T.SphereGeometry(90,48,32),new T.ShaderMaterial({side:T.BackSide,depthWrite:false,uniforms:U,vertexShader:'varying vec3 d;void main(){d=normalize(position);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+fragmentShader:`varying vec3 d;uniform float t;${skyFn}float h(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453);}
+void main(){vec3 n=normalize(d);vec3 c=sky(n.y+.02);vec2 q=vec2(atan(n.x,-n.z),n.y);c+=vec3(.46,.22,.28)*.26*exp(-dot((q-vec2(.05,.03))*vec2(1.5,5.),(q-vec2(.05,.03))*vec2(1.5,5.)));
+vec2 g=q*95.;vec2 i=floor(g);float s=step(.982,h(i));c+=s*smoothstep(.16,.0,length(fract(g)-.5))*(.35+.3*sin(t*.9+h(i+3.)*30.))*smoothstep(.1,.35,n.y);c+=(h(gl_FragCoord.xy)-.5)*.012;gl_FragColor=vec4(c,1.);}`})));
+{const g=new T.PlaneGeometry(90,60,220,150);g.rotateX(-Math.PI/2);g.translate(0,0,-14);const p=g.attributes.position;for(let i=0;i<p.count;i++)p.setY(i,height(p.getX(i),p.getZ(i)));g.computeVertexNormals();
+S.add(new T.Mesh(g,new T.ShaderMaterial({uniforms:U,extensions:{derivatives:true},vertexShader:'varying vec3 w,n;void main(){w=position;n=normal;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',
+fragmentShader:`varying vec3 w,n;uniform float t;${tint}${skyFn}void main(){vec3 v=normalize(cameraPosition-w);float f=pow(1.-max(dot(normalize(n),v),0.),3.);float D=length(w.xz-cameraPosition.xz);
+vec3 c=mix(vec3(.022,.024,.075),vec3(.075,.062,.19),clamp(w.y*.35+.4,0.,1.));c+=vec3(.36,.24,.52)*f*.36;
+float k=w.y*4.2+.15*sin(t*.25);float l=abs(fract(k)-.5)/fwidth(k);c+=tint(w.y*.25+.35)*(1.-smoothstep(.35,1.25,abs(l)))*.075;
+float a=length(w.xz);c+=vec3(.55,.40,.85)*.20*exp(-a*a/14.);c=mix(c,sky(.0),smoothstep(17.,46.,D)*.92);gl_FragColor=vec4(c,1.);}`})))}
+// ---- ribbons of light: every line in the chip and on the ground ----
+const ribbon=(paths,o={})=>{const P=[],N=[],A=[],I=[];let v=0;for(const q of paths){const n=q.p.length;let L=0;const s=[0];for(let i=1;i<n;i++)s.push(L+=q.p[i].distanceTo(q.p[i-1]));for(let i=0;i<n;i++){const a=q.p[Math.max(0,i-1)],b=q.p[Math.min(n-1,i+1)],d=b.clone().sub(a).normalize();if(q.loop&&(i==0||i==n-1))d.copy(q.p[1]).sub(q.p[n-2]).normalize();for(const e of[-1,1]){P.push(q.p[i].x,q.p[i].y,q.p[i].z);N.push(d.x,d.y,d.z);A.push(e,s[i],q.h??rnd(),L)}if(i<n-1){I.push(v,v+1,v+2,v+1,v+3,v+2)}v+=2}}
+const g=new T.BufferGeometry;g.setAttribute('position',new T.Float32BufferAttribute(P,3));g.setAttribute('dir',new T.Float32BufferAttribute(N,3));g.setAttribute('a',new T.Float32BufferAttribute(A,4));g.setIndex(I);
+const m=new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,side:T.DoubleSide,uniforms:{...U,w:{value:o.w||.05},b:{value:o.b||.5},pulse:{value:o.pulse||0},speed:{value:o.speed||2.2},gap:{value:o.gap||7},tone:{value:o.tone??.5},fade:{value:o.fade||0},op:{value:1}},
+vertexShader:`attribute vec3 dir;attribute vec4 a;uniform float w,px;varying vec4 A;varying vec3 W;varying float thin;void main(){vec4 p=modelMatrix*vec4(position,1.);vec3 d=normalize(mat3(modelMatrix)*dir),v=normalize(cameraPosition-p.xyz),s=normalize(cross(d,v));float z=-(viewMatrix*p).z;float mn=px*z*3.2;float ww=max(w,mn);thin=w/ww;p.xyz+=s*a.x*ww;A=a;W=p.xyz;gl_Position=projectionMatrix*viewMatrix*p;}`,
+fragmentShader:`varying vec4 A;varying vec3 W;varying float thin;uniform float t,grow,b,pulse,speed,gap,tone,fade,op;${tint}void main(){float x=abs(A.x);float core=smoothstep(.34,.12,x),gl=exp(-x*x*5.)-.0067;
+float e=(core*.8+gl*.32)*b*mix(.55,1.,thin);float ph=fract((A.y-t*speed)/gap+A.z);float q=(1.-ph)*gap;float p=pulse*smoothstep(0.,.22,q)*(.75*exp(-q*1.9)+.28*exp(-q*.6));
+vec3 c=tint(tone+(A.z-.5)*.55);c=mix(c*c,c,.35)*e*.8;c+=mix(tint(tone+.35),vec3(1.,.93,.94),.35)*p*(core*1.05+gl*.7);
+float k=smoothstep(0.,1.2,grow*(A.w+2.)-A.y);if(fade>0.){k*=1.-smoothstep(.45,1.,A.y/A.w);k*=1.-smoothstep(24.,44.,length(W-cameraPosition));}gl_FragColor=vec4(c*k*op,1.);}`});
+const M=new T.Mesh(g,m);M.frustumCulled=false;return M};
+const V=(x,y,z)=>new T.Vector3(x,y,z),flat=(a,y=0)=>a.map(([x,z])=>V(x,y,z));
+const rr=(w,h,q,cx=0,cz=0)=>{const o=[];for(const[sx,sz,a]of[[1,1,0],[-1,1,1],[-1,-1,2],[1,-1,3]])for(let i=0;i<=7;i++){const f=(a+i/7)*Math.PI/2;o.push([cx+sx*(w-q)+Math.cos(f)*q,cz+sz*(h-q)+Math.sin(f)*q])}o.push(o[0]);return o};
+const circle=(x,z,q,n=18)=>Array.from({length:n+1},(_,i)=>[x+Math.cos(i/n*6.2832)*q,z+Math.sin(i/n*6.2832)*q]);
+// ---- things the threads can become; each curve may carry its own motion ----
+const HP=Math.PI,cv3=(p,f)=>({p,f}),seg=(...a)=>a.map(q=>V(...q)),ring=(c,q,ax='z',n=40)=>Array.from({length:n+1},(_,i)=>{const u=Math.cos(i/n*2*HP)*q,v=Math.sin(i/n*2*HP)*q;return ax=='z'?V(c[0]+u,c[1]+v,c[2]):ax=='y'?V(c[0]+u,c[1],c[2]+v):V(c[0],c[1]+u,c[2]+v)});
+const rz=(v,x,y,a)=>{const c=Math.cos(a),n=Math.sin(a),X=v.x-x,Y=v.y-y;v.x=x+X*c-Y*n;v.y=y+X*n+Y*c},rx=(v,a)=>{const c=Math.cos(a),n=Math.sin(a),Y=v.y,Z=v.z;v.y=Y*c-Z*n;v.z=Y*n+Z*c};
+const tube=(o,y0,y1,q0,q1,n,f)=>{for(let i=0;i<=n;i++){const k=i/n;o.push(cv3(ring([0,y0+(y1-y0)*k,0],q0+(q1-q0)*k,'y',28),f))}for(let i=0;i<8;i++){const a=i/8*2*HP;o.push(cv3(seg([Math.cos(a)*q0,y0,Math.sin(a)*q0],[Math.cos(a)*q1,y1,Math.sin(a)*q1]),f))}};
+const joint=(o,y,q,h,f)=>{for(const z of[-h,-h*.4,h*.4,h])o.push(cv3(ring([0,y,z],q),f));for(const z of[-h,h])o.push(cv3(ring([0,y,z],q*.45),f));for(let i=0;i<10;i++){const a=i/10*2*HP;o.push(cv3(seg([Math.cos(a)*q,y+Math.sin(a)*q,-h],[Math.cos(a)*q,y+Math.sin(a)*q,h]),f))}};
+const arm=()=>{const o=[],q1=t=>.52+.20*Math.sin(t*.7),q2=t=>-1.55+.34*Math.sin(t*.9+1),q3=t=>-.75+.35*Math.sin(t*1.1+2),A=1.95,B=1.65,y0=-1.25;
+ const sh=(v,t)=>{rz(v,0,0,q1(t));v.y+=y0},el=(v,t)=>{rz(v,0,0,q2(t));v.y+=A;sh(v,t)},wr=(v,t)=>{rz(v,0,0,q3(t));v.y+=B;el(v,t)};
+ for(const[y,q]of[[-2.1,1.0],[-1.98,1.0],[-1.9,.82],[-1.66,.76],[-1.6,.6]])o.push(cv3(ring([0,y,0],q,'y',48)));for(let i=0;i<14;i++){const a=i/14*2*HP,c=Math.cos(a),n=Math.sin(a);o.push(cv3(seg([c,-1.98,n],[c*.82,-1.9,n*.82],[c*.76,-1.66,n*.76])))}
+ joint(o,0,.42,.42,sh);tube(o,.36,A-.32,.27,.21,6,sh);joint(o,0,.33,.34,el);tube(o,.28,B-.24,.2,.15,5,el);joint(o,0,.23,.24,wr);tube(o,.2,.5,.14,.2,2,wr);
+ for(const e of[-1,1]){const fi=(v,t)=>{rz(v,e*.16,.5,-e*(.10+.16*Math.sin(t*1.4)));wr(v,t)};for(const z of[-.07,.07]){o.push(cv3(seg([e*.12,.5,z],[e*.42,.78,z],[e*.36,1.12,z],[e*.12,1.32,z]),fi));o.push(cv3(seg([e*.22,.5,z],[e*.54,.76,z],[e*.48,1.18,z],[e*.12,1.40,z],[e*.12,1.32,z]),fi))}}
+ return o.map(c=>({p:c.p,f:(v,t)=>{c.f&&c.f(v,t);v.x-=.75;v.y+=.05}}))};
+const gears=()=>{const o=[],G=(cx,cy,R,n,rot,sp)=>{const u=2*HP/n,f=(v,t)=>{rz(v,0,0,rot(t));v.x+=cx;v.y+=cy},pr=z=>{const a=[];for(let i=0;i<n;i++)for(const[k,q]of[[0,.88],[.2,.88],[.33,1.04],[.59,1.04],[.72,.88]])a.push(V(Math.cos((i+k)*u)*R*q,Math.sin((i+k)*u)*R*q,z));a.push(a[0].clone());return a};
+  for(const z of[-.24,.24]){o.push(cv3(pr(z),f),cv3(ring([0,0,z],R*.74,'z',60),f),cv3(ring([0,0,z],R*.24),f));for(let i=0;i<sp;i++){const a=i/sp*2*HP;for(const d of[-.07,.07])o.push(cv3(seg([Math.cos(a)*R*.24-Math.sin(a)*d,Math.sin(a)*R*.24+Math.cos(a)*d,z],[Math.cos(a)*R*.74-Math.sin(a)*d,Math.sin(a)*R*.74+Math.cos(a)*d,z]),f))}}
+  for(let i=0;i<n;i++){const a=(i+.46)*u;o.push(cv3(seg([Math.cos(a)*R*1.04,Math.sin(a)*R*1.04,-.24],[Math.cos(a)*R*1.04,Math.sin(a)*R*1.04,.24]),f))}o.push(cv3(seg([0,0,-.7],[0,0,.7]),f))};
+ const w=t=>t*.35,u1=2*HP/20,mesh=(ph,n)=>t=>{const u=2*HP/n,k=(ph-.46*u1-w(t))/u1;return ph+HP-.46*u-u*(.5-k)},at=(ph,R)=>[-.85+Math.cos(ph)*(1.5+R)*.965,-.3+Math.sin(ph)*(1.5+R)*.965];
+ G(-.85,-.3,1.5,20,w,6);G(...at(-.3,.825),.825,11,mesh(-.3,11),4);G(...at(1.02,.6),.6,8,mesh(1.02,8),3);return o};
+const book=()=>{const o=[],L=1.95,D=1.3,sy=x=>.34*Math.sin(Math.min(1,x/L)*2.5)*(1-.25*x/L),tilt=v=>{v.y-=.35;rx(v,.42)};
+ for(const e of[-1,1]){for(let k=0;k<5;k++){const y=-.075*k,w=L+.012*k;for(const z of[-D,D])o.push(cv3(Array.from({length:24},(_,i)=>{const x=w*i/23;return V(e*x,sy(x)*(1-k*.13)+y,z)}),tilt));o.push(cv3(seg([e*w,sy(w)*(1-k*.13)+y,-D],[e*w,sy(w)*(1-k*.13)+y,D]),tilt))}
+  o.push(cv3(seg([0,-.42,-D-.1],[e*(L+.14),-.36,-D-.1],[e*(L+.14),-.36,D+.1],[0,-.42,D+.1]),tilt));
+  for(let j=0;j<13;j++){const z=-D+.28+j*.17,b=j%5==4?.62:.9;o.push(cv3(Array.from({length:16},(_,i)=>{const x=e>0?.24+(L*b-.42)*i/15:L-.18-(L*b-.42)*i/15;return V(e*x,sy(x)+.012,z)}),tilt))}}
+ o.push(cv3(seg([0,.01,-D],[0,.01,D]),tilt));
+ for(let k=0;k<3;k++){const f=(v,t)=>{const c=((t*.17+k/3)%1+1)%1,e=c*c*(3-2*c),th=.13+e*(HP-.26),q=v.x,b=th+.55*Math.sin(e*HP)*(q/L-.35)*-1;v.x=q*Math.cos(b);v.y=q*Math.sin(b)*.94+sy(q)*(1-Math.sin(e*HP));tilt(v)};
+  for(const z of[-D,-D*.5,0,D*.5,D])o.push(cv3(Array.from({length:20},(_,i)=>V(L*i/19,0,z)),f));for(const x of[L*.5,L*.76,L])o.push(cv3(seg([x,0,-D],[x,0,D]),f))}return o};
+const sat=()=>{const o=[],f=(v,t)=>{rz(v,0,0,.36);v.y+=.06*Math.sin(t*.8)},h=.52,H=.78;for(const y of[-H,-H/3,H/3,H])o.push(cv3(seg([-h,y,-h],[h,y,-h],[h,y,h],[-h,y,h],[-h,y,-h]),f));for(const x of[-h,h])for(const z of[-h,h])o.push(cv3(seg([x,-H,z],[x,H,z]),f));for(const z of[-h,h]){o.push(cv3(ring([0,-.5,z],.17),f),cv3(ring([0,-.5,z],.09),f));for(const q of[-.26,.26])o.push(cv3(seg([q,-.15,z],[q,.66,z]),f))}
+ for(const e of[-1,1]){const g=(v,t)=>{const a=.35+.45*Math.sin(t*.35);rx(v,a);f(v,t)},x0=e*.86,x1=e*2.75;for(const z of[-.06,.06])o.push(cv3(seg([e*h,0,z],[x0,0,z]),g));for(let j=0;j<=4;j++)o.push(cv3(seg([x0,-.62+j*.31,0],[x1,-.62+j*.31,0]),g));for(let i=0;i<=8;i++){const x=x0+(x1-x0)*i/8;o.push(cv3(seg([x,-.62,0],[x,.62,0]),g))}}
+ for(let i=0;i<6;i++){const q=.1+i*.11;o.push(cv3(ring([0,H+.22+q*q*.75,0],q,'y'),f))}for(let i=0;i<10;i++){const a=i/10*2*HP;o.push(cv3(Array.from({length:9},(_,k)=>{const q=.65*k/8;return V(Math.cos(a)*q,H+.22+q*q*.75,Math.sin(a)*q)}),f))}o.push(cv3(seg([0,H,0],[0,H+.95,0]),f),cv3(ring([0,H+.95,0],.06,'y',14),f));for(const[a,b]of[[1,1],[-1,1],[1,-1],[-1,-1]])o.push(cv3(seg([a*h,-H,b*h],[a*(h+.42),-H-.62,b*(h+.42)]),f));return o};
+const chip=()=>{const o=[],Lf=y=>(v,t)=>{v.y+=y*(.75+.25*Math.sin(t*.8))-1;rx(v,.16)},a=Lf(0),b=Lf(.7),c=Lf(1.4),d=Lf(2.1),q=(l,f)=>o.push(cv3(flat(l),f));q(rr(1.9,1.9,.2),a);for(let i=-2;i<=2;i++)for(let j=-2;j<=2;j++)if(i||j)q(circle(i*.72,j*.72,.16),a);
+ q(rr(1.9,1.9,.2),b);for(let s=0;s<4;s++)for(let i=0;i<11;i++){const u=(i-5)*.16,x=(i-5)*.31,m=Math.abs(x-u),w=s*HP/2;q([[u,1],[u,1.72-m-.05],[x,1.72-.05],[x,1.84]].map(([X,Z])=>[X*Math.cos(w)-Z*Math.sin(w),X*Math.sin(w)+Z*Math.cos(w)]),b)}
+ q(rr(.95,.95,.06),c);const cut=(x,z,w,h,n)=>{if(!n){q(rr(w/2-.025,h/2-.025,.03,x,z),c);return}const k=.38+rnd()*.24;if(w>h){cut(x-w/2+w*k/2,z,w*k,h,n-1);cut(x+w/2-w*(1-k)/2,z,w*(1-k),h,n-1)}else{cut(x,z-h/2+h*k/2,w,h*k,n-1);cut(x,z+h/2-h*(1-k)/2,w,h*(1-k),n-1)}};cut(0,0,1.76,1.76,4);q(rr(1.9,1.9,.2),d);q(rr(1.7,1.7,.12),d);q(circle(-1.4,1.4,.1),d);return o};
+const flow=()=>Array.from({length:90},(_,i)=>{const z=-3+i/90*5,h=rnd();return cv3(Array.from({length:40},(_,k)=>{const x=-9+k/39*18;return V(x,-1.7+.6*Math.sin(x*.45+z*.7)+.25*Math.sin(x*.9+h)+(h-.5)*.35,z)}),(v,t)=>{v.y+=.12*Math.sin(t+v.x)})});
+// every shape is resampled into the same number of strands, so one can turn into another
+const K=300,N=34,strands=cs=>{const len=cs.map(c=>c.p.reduce((s,p,i)=>i?s+p.distanceTo(c.p[i-1]):0,0)),n=cs.map(()=>1);for(let k=cs.length;k<K;k++){let b=0,m=-1;len.forEach((l,i)=>{const q=l/n[i];if(q>m){m=q;b=i}});n[b]++}const out=[];cs.forEach((c,i)=>{const cum=[0];for(let k=1;k<c.p.length;k++)cum.push(cum[k-1]+c.p[k].distanceTo(c.p[k-1]));let j=1;for(let s=0;s<n[i];s++){const q=[];j=1;for(let k=0;k<N;k++){const d=len[i]*(s+k/(N-1))/n[i];while(j<cum.length-1&&cum[j]<d)j++;q.push(c.p[j-1].clone().lerp(c.p[j],Math.min(1,(d-cum[j-1])/((cum[j]-cum[j-1])||1))))}out.push({q,f:c.f,l:len[i]/n[i]})}});
+ const tmp=new T.Vector3;out.forEach(s=>{tmp.copy(s.q[N>>1]);s.f&&s.f(tmp,0);s.k=Math.atan2(tmp.y,tmp.x)});return out.slice(0,K).sort((a,b)=>a.k-b.k)};
+const shapes=[flow,arm,gears,book,sat,chip].map(f=>strands(f()));
+const obj=new T.Group;obj.position.y=3.15;S.add(obj);
+const thread=(()=>{const g=new T.BufferGeometry,P=new Float32Array(K*N*6),D=new Float32Array(K*N*6),A=new Float32Array(K*N*8),I=[];for(let s=0;s<K;s++){const h=rnd();for(let k=0;k<N;k++)for(let e=0;e<2;e++){const v=(s*N+k)*2+e;A.set([e*2-1,k/(N-1),h,1],v*4);if(!e&&k<N-1)I.push(v,v+1,v+2,v+1,v+3,v+2)}}g.setAttribute('position',new T.BufferAttribute(P,3).setUsage(T.DynamicDrawUsage));g.setAttribute('dir',new T.BufferAttribute(D,3).setUsage(T.DynamicDrawUsage));g.setAttribute('a',new T.BufferAttribute(A,4));g.setIndex(I);
+ const m=ribbon([{p:[V(0,0,0),V(1,0,0)]}],{w:.034,b:.72,pulse:.55,speed:.28,gap:3.4,tone:.5}).material,M=new T.Mesh(g,m);M.frustumCulled=false;obj.add(M);return{g,P,D,m}})();
+const HOLD=4.6,MOVE=2.6,va=new T.Vector3,vb=new T.Vector3,line=Array.from({length:N},()=>new T.Vector3),hs=Array.from({length:K},()=>[rnd(),rnd()-.5,rnd()-.5,rnd()-.5]);
+const morph=time=>{const t=Math.max(0,time-.5),c=t/(HOLD+MOVE),i=Math.floor(c),u=Math.min(1,(c-i)*(HOLD+MOVE)/MOVE),ix=n=>n==0?0:1+(n-1)%(shapes.length-1),A=shapes[ix(i)],B=shapes[ix(i+1)];thread.m.uniforms.w.value=.034;thread.m.uniforms.b.value=.72-.42*(i==0?1-u*u:Math.sin(u*HP));
+ for(let s=0;s<K;s++){const h=hs[s],x=Math.min(1,Math.max(0,u*1.55-h[0]*.55)),e=x*x*x*(x*(6*x-15)+10),w=Math.sin(e*HP),a=A[s],b=B[s];for(let k=0;k<N;k++){const l=line[k];if(e<1){va.copy(a.q[k]);a.f&&a.f(va,time)}if(e>0){vb.copy(b.q[k]);b.f&&b.f(vb,time)}if(e<=0)l.copy(va);else if(e>=1)l.copy(vb);else{l.copy(va).lerp(vb,e);const z=k/(N-1)*2.2+h[0]*6;l.x+=w*(h[1]*1.5+.42*Math.sin(z+time));l.y+=w*(h[2]*1.3+.42*Math.cos(z*1.2+time*.8));l.z+=w*(h[3]*2+.35*Math.sin(z*.8))}}
+  for(let k=0;k<N;k++){const p=line[k],q=line[Math.max(0,k-1)],r2=line[Math.min(N-1,k+1)];let dx=r2.x-q.x,dy=r2.y-q.y,dz=r2.z-q.z;const n=Math.hypot(dx,dy,dz)||1;dx/=n;dy/=n;dz/=n;let o=(s*N+k)*6;for(let e2=0;e2<2;e2++,o+=3){thread.P[o]=p.x;thread.P[o+1]=p.y;thread.P[o+2]=p.z;thread.D[o]=dx;thread.D[o+1]=dy;thread.D[o+2]=dz}}}
+ thread.g.attributes.position.needsUpdate=thread.g.attributes.dir.needsUpdate=true};
+// ---- slow streams of light over the hills ----
+{const st=[];for(let i=0;i<26;i++){const q=[],z0=-7+i*.62,h=rnd();for(let k=0;k<=120;k++){const x=-17+k/120*34,z=z0+1.5*Math.sin(x*.19+i*.09)+.5*Math.sin(x*.4+h*2);q.push(V(x,height(x,z)+.04,z))}st.push({p:q,h})}S.add(ribbon(st,{w:.032,b:.17,pulse:.75,speed:1.5,gap:15,tone:.35}))}
+// ---- drifting motes ----
+const motes=(()=>{const n=260,p=[],a=[];for(let i=0;i<n;i++){p.push((rnd()-.5)*26,rnd()*8,(rnd()-.5)*18-2);a.push(rnd())}const g=new T.BufferGeometry;g.setAttribute('position',new T.Float32BufferAttribute(p,3));g.setAttribute('h',new T.Float32BufferAttribute(a,1));const m=new T.Points(g,new T.ShaderMaterial({transparent:true,depthWrite:false,blending:T.AdditiveBlending,uniforms:{...U,z:{value:1}},vertexShader:'attribute float h;uniform float t,z;varying float H;void main(){vec3 p=position;p.y=mod(p.y+t*(.05+.09*h),8.);p.x+=sin(t*.2+h*40.)*.35;H=h;vec4 m=modelViewMatrix*vec4(p,1.);gl_Position=projectionMatrix*m;gl_PointSize=z*(14.+34.*h*h)/-m.z;}',fragmentShader:`varying float H;uniform float t,grow;${tint}void main(){float d=length(gl_PointCoord-.5)*2.;gl_FragColor=vec4(tint(H)*pow(max(1.-d,0.),2.)*(.28+.22*sin(t*.7+H*50.))*grow,1.);}`}));m.frustumCulled=false;S.add(m);return m})();
+// ---- camera, sizing, motion ----
+let narrow=false,mx=0,my=0,sx=0,sy=0,time=still?6:0,last=0,run=!still,seen=true;
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+const pose=()=>{const g=ease(time/3.4);U.t.value=time;U.grow.value=g*1.02;
+ morph(time);obj.visible=!narrow||document.body.dataset.view=="home";obj.rotation.y=-.42+.34*Math.sin(time*.21)+sx*.12;
+ const a=.10*Math.sin(time*.13)+sx*.10,d=narrow?21:12.6,h=(narrow?6.4:5.0)+sy*.5+.18*Math.sin(time*.17),tx=0;cam.position.set(Math.sin(a)*d,h,Math.cos(a)*d);cam.lookAt(tx,narrow?3.1:2.95,0)};
+const size=()=>{const w=cv.clientWidth,h=cv.clientHeight,dpr=Math.min(devicePixelRatio||1,w>1500?1.5:2);narrow=w<=800;r.setPixelRatio(dpr);r.setSize(w,h,false);cam.aspect=w/h;cam.fov=narrow?36:34;cam.setViewOffset(w,h,narrow?0:-w*.205,narrow?-h*.17:-h*.02,w,h);U.px.value=Math.tan(cam.fov*Math.PI/360)/h/dpr*1.;motes.material.uniforms.z.value=dpr;pose();r.render(S,cam)};
+const tick=n=>{requestAnimationFrame(tick);const dt=Math.min(.05,(n-last)/1000);last=n;if(!run||!seen||document.hidden)return;time+=dt;sx+=(mx-sx)*.035;sy+=(my-sy)*.035;pose();r.render(S,cam)};
+const ro=new ResizeObserver(size);ro.observe(cv);const io=new IntersectionObserver(e=>{seen=e[0].isIntersecting});io.observe(cv);
+document.querySelector('.hero').addEventListener('pointermove',e=>{if(e.pointerType=='mouse'){mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1}});
+const pb=document.getElementById('pause'),lab=()=>pb.textContent=run?'Pause motion':'Play motion';pb.onclick=()=>{run=!run;lab()};lab();
+size();requestAnimationFrame(tick);
+}
+</script></body></html>
